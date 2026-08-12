@@ -1,0 +1,132 @@
+body {
+    font-family: "Bebas Neue", sans-serif;
+    margin: 0;
+}
+.header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: #B11313;
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+
+}
+.left-section-head {
+    display: flex;
+
+
+}
+
+.left-section-head h1{
+    font-size: 50px;
+    color: white;
+    text-align: center;
+    padding-left: 20px;
+}
+.header-links {
+    font-size: 30px;
+    display: flex;
+    gap: 50px;
+    padding-right: 30px;
+
+}
+.header-links a {
+    text-decoration: none;
+    color: white;
+}
+.header-links a:hover {
+    color: black;
+
+}
+.home-section {
+background-color: #050117;
+    background-size: cover;
+}
+.home-content {
+    text-align: center;
+    font-size: 40px;
+    padding: 300px;
+    color: white;
+}
+.home-content a {
+    text-decoration: none;
+}
+.home-content a:hover {
+    color: #B11313;
+}
+hr {
+    margin: 0;
+    height: 20px;
+    background-color: #000000;
+    border: none;
+}
+.about-section {
+    margin-top: 0;
+    padding: 10px;
+    background-color: rgb(47, 1, 1);
+    background-size: cover;
+    
+
+}
+.about-title {
+    text-align: center;
+    font-size: 30px;
+    color: white;
+}
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+}
+.about-content img {
+    width: 550px;
+    border-radius: 25px;
+    border: solid white;
+    box-shadow: 0 0 10px white;
+}
+.about-content p {
+    font-size: 35px;
+    color: white;
+}
+.characters-section {
+    background-color: #050117;
+    padding: 10px;
+ 
+
+}
+.characters-section-title {
+    text-align: center;
+    font-size: 30px;
+    color: white;
+   
+}
+.characters-content {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px;
+
+}
+.characters-content img {
+    width: 320px;
+}
+.card {
+    display: flex;
+    flex-direction: column;
+    border-radius: 25px;
+    
+    
+
+}
+.card img {
+    border-radius: 25px 25px 0 0;
+
+}
+.card-info {
+    background-color: white;
+    border-radius: 0 0 25px 25px;
+    max-width: 300px;
+    padding: 10px;
+}
